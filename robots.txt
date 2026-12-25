@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaeyun00015-prog.github.io/hoursheet/sitemap.xml

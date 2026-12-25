@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Card Calculator – Free Weekly Hours &amp; Decimal Time Card</title>
+<meta name="description" content="Free time card calculator: enter clock-in, clock-out and lunch breaks for each day to total weekly work hours, decimal hours, overtime and estimated gross pay. No sign-up, runs in your browser.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jaeyun00015-prog.github.io/hoursheet/"><meta property="og:type" content="website">
+<meta property="og:site_name" content="HourSheet">
+<meta property="og:title" content="Time Card Calculator – Free Weekly Hours &amp; Decimal Time Card">
+<meta property="og:description" content="Total your weekly work hours with breaks, see decimal hours, overtime and estimated gross pay. Free, private, no sign-up.">
+<meta property="og:url" content="https://jaeyun00015-prog.github.io/hoursheet/">
+<meta property="og:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Time Card Calculator – Free Weekly Hours &amp; Decimal Time Card">
+<meta name="twitter:description" content="Total your weekly work hours with breaks, see decimal hours, overtime and estimated gross pay.">
+<meta name="twitter:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="theme-color" content="#1f4fd1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "HourSheet Time Card Calculator",
+      "url": "https://jaeyun00015-prog.github.io/hoursheet/",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Free online time card calculator for weekly work hours, breaks, decimal hours, overtime and estimated gross pay.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I calculate hours worked on a time card?", "acceptedAnswer": { "@type": "Answer", "text": "Subtract the clock-in time from the clock-out time, then subtract any unpaid break. For example, 9:00 AM to 5:30 PM with a 30-minute lunch is 8 hours." } },
+        { "@type": "Question", "name": "What are decimal hours?", "acceptedAnswer": { "@type": "Answer", "text": "Decimal hours express minutes as a fraction of an hour, so payroll can multiply hours by an hourly rate. 30 minutes is 0.50 hours, 15 minutes is 0.25 hours and 45 minutes is 0.75 hours." } },
+        { "@type": "Question", "name": "Does the calculator handle overnight shifts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. If the clock-out time is earlier than the clock-in time, the calculator assumes the shift ends on the next day." } },
+        { "@type": "Question", "name": "Is my data saved or sent to a server?", "acceptedAnswer": { "@type": "Answer", "text": "All calculations happen in your browser. Entries are kept only in your own browser's local storage so they are still there when you come back, and you can clear them at any time." } },
+        { "@type": "Question", "name": "Is the pay estimate exact?", "acceptedAnswer": { "@type": "Answer", "text": "No. Gross pay is a simple estimate based on the hours and rate you enter. It does not include taxes, deductions, daily overtime rules, holiday pay or employer-specific policies." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav" aria-label="Main">
+<a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f4fd1"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M16 10.5V16l4 2.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>HourSheet</span></a>
+<ul><li><a href="index.html" aria-current="page">Time Card Calculator</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+</nav></header>
+<main id="main">
+<section class="hero">
+<h1>Time Card Calculator</h1>
+<p>Add up your work hours for the week. Enter clock-in, clock-out and unpaid breaks for each day, and get the total in hours and minutes and in decimal hours, plus optional overtime and estimated gross pay.</p>
+</section>
+
+<!-- AD SLOT 1 (top, below the intro). Non-intrusive. Insert the AdSense <ins class="adsbygoogle"> unit here after approval. Empty until then. -->
+<div class="ad-slot" data-ad-slot="top" aria-hidden="true"></div>
+
+<section class="card" aria-labelledby="tool-title">
+<h2 id="tool-title" style="position:absolute;left:-9999px">Weekly time card</h2>
+<div class="toolbar">
+<button type="button" id="btn-example">Load example week</button>
+<button type="button" id="btn-clear">Clear all</button>
+</div>
+<div class="tc-head" aria-hidden="true"><div>Day</div><div>Clock in</div><div>Clock out</div><div>Break (min)</div><div style="text-align:right">Day total</div><div></div></div>
+<div id="tc-body"></div>
+
+<div class="options">
+<div><label for="rate">Hourly rate (optional)</label><input type="number" id="rate" min="0" step="0.01" inputmode="decimal" placeholder="e.g. 18.00"></div>
+<div class="check"><input type="checkbox" id="ot-enabled"><label for="ot-enabled" style="margin:0">Calculate weekly overtime</label></div>
+<div class="ot-fields" id="ot-fields"><label for="ot-threshold">Overtime after (hours/week)</label><input type="number" id="ot-threshold" min="0" step="0.5" value="40"></div>
+<div class="ot-fields" id="ot-fields-2"><label for="ot-mult">Overtime multiplier</label><input type="number" id="ot-mult" min="1" step="0.1" value="1.5"></div>
+</div>
+
+<div class="alert" id="tc-alert" role="alert" hidden></div>
+
+<div class="results" aria-live="polite">
+<div class="stat main"><div class="k">Total hours</div><div class="v" id="r-total">0h 00m</div></div>
+<div class="stat"><div class="k">Decimal hours</div><div class="v" id="r-decimal">0.00</div></div>
+<div class="stat"><div class="k">Regular / overtime</div><div class="v"><span id="r-regular">0h 00m</span> <span style="font-size:.9rem;font-weight:500">/ <span id="r-ot">—</span></span></div></div>
+<div class="stat"><div class="k">Estimated gross pay</div><div class="v" id="r-pay">—</div><div class="k" id="r-pay-detail" style="font-weight:400">Enter an hourly rate</div></div>
+</div>
+<div class="result-actions">
+<button type="button" class="primary" id="btn-copy">Copy summary</button>
+<button type="button" id="btn-print">Print</button>
+<span class="copied" id="copy-msg" role="status"></span>
+</div>
+</section>
+
+<!-- AD SLOT 2 (below the tool, after results). -->
+<div class="ad-slot" data-ad-slot="after-tool" aria-hidden="true"></div>
+
+<article class="content">
+<h2>How to use this time card calculator</h2>
+<ol>
+<li>For each day you worked, enter your <strong>clock-in</strong> and <strong>clock-out</strong> time. Use the time picker, or type the time.</li>
+<li>Enter the unpaid <strong>break</strong> in minutes, for example 30 for a half-hour lunch. Leave it empty if you had no unpaid break.</li>
+<li>If you worked a split shift, click <strong>+ shift</strong> to add a second clock-in and clock-out on the same day.</li>
+<li>Optionally enter your <strong>hourly rate</strong>, and turn on <strong>weekly overtime</strong> if you want hours above a weekly threshold counted separately.</li>
+<li>Read the totals at the bottom. Use <strong>Copy summary</strong> or <strong>Print</strong> to keep a record.</li>
+</ol>
+<p>Your entries are remembered in this browser, so you can come back later. Click <strong>Clear all</strong> to erase them.</p>
+
+<h2>How work hours are calculated</h2>
+<p>Hours worked = clock-out time − clock-in time − unpaid break. The weekly total is the sum of every day and shift. For example:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Clock in</th><th>Clock out</th><th>Break</th><th>Hours worked</th><th>Decimal</th></tr></thead>
+<tbody>
+<tr><td>9:00 AM</td><td>5:30 PM</td><td>30 min</td><td>8h 00m</td><td>8.00</td></tr>
+<tr><td>8:30 AM</td><td>5:00 PM</td><td>45 min</td><td>7h 45m</td><td>7.75</td></tr>
+<tr><td>10:00 AM</td><td>2:15 PM</td><td>none</td><td>4h 15m</td><td>4.25</td></tr>
+<tr><td>10:00 PM</td><td>6:00 AM (next day)</td><td>30 min</td><td>7h 30m</td><td>7.50</td></tr>
+</tbody></table></div>
+
+<h2>Minutes to decimal hours chart</h2>
+<p>Payroll systems usually pay in decimal hours. To convert, divide the minutes by 60.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Minutes</th><th>Decimal</th><th>Minutes</th><th>Decimal</th><th>Minutes</th><th>Decimal</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>0.08</td><td>25</td><td>0.42</td><td>45</td><td>0.75</td></tr>
+<tr><td>10</td><td>0.17</td><td>30</td><td>0.50</td><td>50</td><td>0.83</td></tr>
+<tr><td>15</td><td>0.25</td><td>35</td><td>0.58</td><td>55</td><td>0.92</td></tr>
+<tr><td>20</td><td>0.33</td><td>40</td><td>0.67</td><td>60</td><td>1.00</td></tr>
+</tbody></table></div>
+
+<!-- AD SLOT 3 (in-content, between guide sections). -->
+<div class="ad-slot" data-ad-slot="in-content" aria-hidden="true"></div>
+
+<h2>Overtime and pay estimates</h2>
+<p>When weekly overtime is on, hours above the threshold you choose (40 hours by default) are shown as overtime, and the pay estimate multiplies those hours by the overtime multiplier (1.5 by default). Overtime rules differ by country, state and employer, and some places use daily overtime. Always check your payslip and your employer's policy. This tool gives an estimate only and is not payroll, tax or legal advice.</p>
+
+<h2>Frequently asked questions</h2>
+<details open><summary>How do I calculate hours worked on a time card?</summary><p>Subtract the clock-in time from the clock-out time, then subtract any unpaid break. For example, 9:00 AM to 5:30 PM with a 30-minute lunch is 8 hours.</p></details>
+<details><summary>What are decimal hours?</summary><p>Decimal hours express minutes as a fraction of an hour, so payroll can multiply hours by an hourly rate. 30 minutes is 0.50 hours, 15 minutes is 0.25 hours and 45 minutes is 0.75 hours.</p></details>
+<details><summary>Does the calculator handle overnight shifts?</summary><p>Yes. If the clock-out time is earlier than the clock-in time, the calculator assumes the shift ends on the next day.</p></details>
+<details><summary>Can I enter a split shift?</summary><p>Yes. Click “+ shift” next to a day to add a second clock-in and clock-out. Both shifts are added to that day's total.</p></details>
+<details><summary>Should I enter paid breaks?</summary><p>Only subtract breaks that are unpaid. If a short break is paid, leave the break field empty or enter only the unpaid part.</p></details>
+<details><summary>Is my data saved or sent to a server?</summary><p>All calculations happen in your browser. Entries are kept only in your own browser's local storage so they are still there when you come back, and you can clear them at any time. See our <a href="privacy.html">Privacy Policy</a>.</p></details>
+<details><summary>Is the pay estimate exact?</summary><p>No. Gross pay is a simple estimate based on the hours and rate you enter. It does not include taxes, deductions, daily overtime rules, holiday pay or employer-specific policies.</p></details>
+</article>
+</main>
+<footer class="site-footer"><div class="inner"><span>© 2026 HourSheet. Free tools that run in your browser.</span>
+<ul><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="contact.html">Contact</a></li></ul></div></footer>
+<script src="assets/timecard.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
