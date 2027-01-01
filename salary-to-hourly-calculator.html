@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salary to Hourly Calculator – Convert Annual Salary to Hourly | HourSheet</title>
+<meta name="description" content="Convert your annual, monthly or weekly salary into an hourly rate. Free salary to hourly calculator with adjustable hours, paid weeks and pay periods.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jaeyun00015-prog.github.io/hoursheet/salary-to-hourly-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HourSheet">
+<meta property="og:title" content="Salary to Hourly Calculator – Convert Annual Salary to Hourly | HourSheet">
+<meta property="og:description" content="Convert your annual, monthly or weekly salary into an hourly rate. Free salary to hourly calculator with adjustable hours, paid weeks and pay periods.">
+<meta property="og:url" content="https://jaeyun00015-prog.github.io/hoursheet/salary-to-hourly-calculator.html">
+<meta property="og:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Salary to Hourly Calculator – Convert Annual Salary to Hourly | HourSheet">
+<meta name="twitter:description" content="Convert your annual, monthly or weekly salary into an hourly rate. Free salary to hourly calculator with adjustable hours, paid weeks and pay periods.">
+<meta name="twitter:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="theme-color" content="#1f4fd1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=20270101">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "HourSheet Salary to Hourly Calculator",
+      "url": "https://jaeyun00015-prog.github.io/hoursheet/salary-to-hourly-calculator.html",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Convert your annual, monthly or weekly salary into an hourly rate. Free salary to hourly calculator with adjustable hours, paid weeks and pay periods.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many working hours are in a year?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 40 hours per week for 52 weeks, there are 2,080 hours. Multiply your own weekly hours by your paid weeks if your schedule is different."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between biweekly and semimonthly pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Biweekly pay usually means 26 paychecks per year, one every two weeks. Semimonthly pay means 24 paychecks, two per month. For the same annual salary, a semimonthly paycheck is larger than a biweekly one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does this calculator handle unpaid weeks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It divides the annual pay you enter by hours per week and paid weeks per year. Daily and weekly results describe a typical paid day or week. Biweekly, semimonthly and monthly amounts spread the annual total evenly across the year."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator show take-home pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All amounts are gross pay before income tax, payroll taxes, benefits and other deductions. Check your payslip for your actual take-home pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my pay information saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This calculator runs in your browser and does not send or save the numbers you enter."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "HourSheet",
+          "item": "https://jaeyun00015-prog.github.io/hoursheet/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Salary to Hourly Calculator",
+          "item": "https://jaeyun00015-prog.github.io/hoursheet/salary-to-hourly-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav" aria-label="Main">
+<a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f4fd1"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M16 10.5V16l4 2.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>HourSheet</span></a>
+<ul><li><a href="index.html">Time Card</a></li><li><a href="salary-to-hourly-calculator.html" aria-current="page">Salary to Hourly</a></li><li><a href="hourly-to-salary-calculator.html">Hourly to Salary</a></li><li><a href="overtime-pay-calculator.html">Overtime Pay</a></li><li><a href="pay-raise-calculator.html">Pay Raise</a></li><li><a href="about.html">About</a></li></ul>
+</nav></header>
+<main id="main">
+<section class="hero">
+<h1>Salary to Hourly Calculator</h1>
+<p>Find out what your salary is worth per hour. Enter your gross pay, choose how often you are paid, and adjust the schedule to match your job.</p>
+</section>
+<section class="card" aria-label="Salary to Hourly Calculator">
+<form id="calc-form" data-calculator="salaryToHourly" novalidate>
+<div class="calc-fields"><div class="calc-field"><label for="salary">Gross pay amount</label><input type="number" id="salary" name="salary" value="60000" min="0" max="1000000000" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="frequency">Pay frequency</label><select id="frequency" name="frequency"><option value="annual">Annual</option><option value="monthly">Monthly (12 per year)</option><option value="semimonthly">Semimonthly (24 per year)</option><option value="biweekly">Biweekly (26 per year)</option><option value="weekly">Weekly (52 per year)</option></select></div><div class="calc-field"><label for="hours">Hours worked per week</label><input type="number" id="hours" name="hours" value="40" min="0.1" max="168" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="days">Days worked per week</label><input type="number" id="days" name="days" value="5" min="1" max="7" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="weeks">Paid weeks per year</label><input type="number" id="weeks" name="weeks" value="52" min="0.1" max="52" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="currency">Display currency</label><select id="currency" name="currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="EUR">EUR (€)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option></select></div></div>
+<div class="result-actions"><button class="primary" type="submit">Calculate</button><button type="reset">Reset</button></div>
+</form>
+<div class="alert" id="calc-alert" role="alert" hidden></div>
+<noscript><p class="notice">Enable JavaScript to use this calculator.</p></noscript>
+<div id="calc-results" aria-live="polite"><div class="stat main calc-main"><div class="k">Hourly rate</div><div class="v" id="main-value">—</div></div><div class="table-wrap"><table><thead><tr><th scope="col">Pay period</th><th scope="col">Gross pay</th></tr></thead><tbody><tr><th scope="row">Hourly</th><td><span id="out-hourly">—</span></td></tr><tr><th scope="row">Daily (typical working day)</th><td><span id="out-daily">—</span></td></tr><tr><th scope="row">Weekly (typical paid week)</th><td><span id="out-weekly">—</span></td></tr><tr><th scope="row">Biweekly (26 paychecks)</th><td><span id="out-biweekly">—</span></td></tr><tr><th scope="row">Semimonthly (24 paychecks)</th><td><span id="out-semimonthly">—</span></td></tr><tr><th scope="row">Monthly (12 payments)</th><td><span id="out-monthly">—</span></td></tr><tr><th scope="row">Annual</th><td><span id="out-annual">—</span></td></tr></tbody></table></div></div>
+<p class="calc-note">Gross pay before taxes and deductions. Currency selection changes the display only; it does not convert between currencies.</p>
+</section>
+<article class="content">
+<h2>How to convert salary to hourly pay</h2><p>Divide your annual gross salary by the total number of hours you work in a year. For a 40-hour week and 52 paid weeks, divide by 2,080 hours.</p><p><strong>Hourly pay = annual salary ÷ (hours per week × paid weeks per year)</strong></p><p>For example, a $60,000 annual salary at 40 hours per week for 52 weeks is $60,000 ÷ 2,080 = $28.85 per hour. If you start with a monthly paycheck, the calculator first multiplies it by 12 to find the annual equivalent.</p><h2>Annual salary to hourly pay examples</h2><p>These examples assume 40 hours per week and 52 paid weeks.</p><div class="table-wrap"><table><thead><tr><th scope="col">Annual salary</th><th scope="col">Hourly</th><th scope="col">Monthly</th></tr></thead><tbody><tr><th scope="row">$30,000.00</th><td>$14.42</td><td>$2,500.00</td></tr><tr><th scope="row">$40,000.00</th><td>$19.23</td><td>$3,333.33</td></tr><tr><th scope="row">$50,000.00</th><td>$24.04</td><td>$4,166.67</td></tr><tr><th scope="row">$60,000.00</th><td>$28.85</td><td>$5,000.00</td></tr><tr><th scope="row">$75,000.00</th><td>$36.06</td><td>$6,250.00</td></tr><tr><th scope="row">$100,000.00</th><td>$48.08</td><td>$8,333.33</td></tr></tbody></table></div><h2>Choosing the right number of paid weeks</h2><p>Leave paid weeks at 52 if your vacation and holidays are paid. If you take unpaid time off, enter the total salary you actually receive during the year and the weeks you are paid. To compare your contracted schedule with the hours you really work, run the calculation once with each number.</p><p>Comparing an hourly job offer? Use the <a href="hourly-to-salary-calculator.html">Hourly to Salary Calculator</a> to put both offers on the same basis.</p>
+<h2>Frequently asked questions</h2>
+<details open><summary>How many working hours are in a year?</summary><p>At 40 hours per week for 52 weeks, there are 2,080 hours. Multiply your own weekly hours by your paid weeks if your schedule is different.</p></details>
+<details><summary>What is the difference between biweekly and semimonthly pay?</summary><p>Biweekly pay usually means 26 paychecks per year, one every two weeks. Semimonthly pay means 24 paychecks, two per month. For the same annual salary, a semimonthly paycheck is larger than a biweekly one.</p></details>
+<details><summary>How does this calculator handle unpaid weeks?</summary><p>It divides the annual pay you enter by hours per week and paid weeks per year. Daily and weekly results describe a typical paid day or week. Biweekly, semimonthly and monthly amounts spread the annual total evenly across the year.</p></details>
+<details><summary>Does this calculator show take-home pay?</summary><p>No. All amounts are gross pay before income tax, payroll taxes, benefits and other deductions. Check your payslip for your actual take-home pay.</p></details>
+<details><summary>Is my pay information saved?</summary><p>No. This calculator runs in your browser and does not send or save the numbers you enter.</p></details>
+</article>
+<aside class="workbook-cta" aria-labelledby="workbook-title"><div><h2 id="workbook-title">Job hunting? Get the Job Search &amp; Interview Prep Workbook ($12)</h2><p>Organize your job applications and prepare interview answers with a printable planner, application tracker and STAR story builder.</p></div><a class="cta-link" href="https://gumroad.com/l/bumul">View workbook on Gumroad →</a></aside>
+<nav class="related-tools" aria-label="More calculators"><h2>More free HourSheet calculators</h2><ul class="tool-grid"><li><a href="index.html"><strong>Time Card Calculator</strong><span>Add up daily clock-in and clock-out times, subtract breaks, and get weekly hours.</span></a></li><li><a href="hourly-to-salary-calculator.html"><strong>Hourly to Salary Calculator</strong><span>See what your hourly wage adds up to per week, month and year.</span></a></li><li><a href="overtime-pay-calculator.html"><strong>Overtime Pay Calculator</strong><span>Estimate regular pay, time-and-a-half and double-time pay for a workweek.</span></a></li><li><a href="pay-raise-calculator.html"><strong>Pay Raise Calculator</strong><span>Calculate a raise by percentage or compare your current pay with a new offer.</span></a></li></ul></nav>
+</main>
+<footer class="site-footer"><div class="inner"><span>© 2026 HourSheet. Free tools that run in your browser.</span>
+<ul><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="contact.html">Contact</a></li></ul></div></footer>
+<script src="assets/calculators.js?v=20270101" defer></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overtime Pay Calculator – Time and a Half &amp; Double Time | HourSheet</title>
+<meta name="description" content="Free overtime pay calculator. Calculate regular hours, time-and-a-half and double-time pay from an hourly wage or annual salary, with an adjustable threshold.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jaeyun00015-prog.github.io/hoursheet/overtime-pay-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HourSheet">
+<meta property="og:title" content="Overtime Pay Calculator – Time and a Half &amp; Double Time | HourSheet">
+<meta property="og:description" content="Free overtime pay calculator. Calculate regular hours, time-and-a-half and double-time pay from an hourly wage or annual salary, with an adjustable threshold.">
+<meta property="og:url" content="https://jaeyun00015-prog.github.io/hoursheet/overtime-pay-calculator.html">
+<meta property="og:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Overtime Pay Calculator – Time and a Half &amp; Double Time | HourSheet">
+<meta name="twitter:description" content="Free overtime pay calculator. Calculate regular hours, time-and-a-half and double-time pay from an hourly wage or annual salary, with an adjustable threshold.">
+<meta name="twitter:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="theme-color" content="#1f4fd1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=20270101">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "HourSheet Overtime Pay Calculator",
+      "url": "https://jaeyun00015-prog.github.io/hoursheet/overtime-pay-calculator.html",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Free overtime pay calculator. Calculate regular hours, time-and-a-half and double-time pay from an hourly wage or annual salary, with an adjustable threshold.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does time and a half mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Time and a half means each overtime hour is paid at 1.5 times the regular hourly rate. Double time means each of those hours is paid at twice the regular rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I enter double-time hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter all hours worked in the total hours field, then enter the portion paid at double time in the double-time field. For a 48-hour week with 2 double-time hours, enter 48 and 2. Do not add the double-time hours a second time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the calculator automatically apply daily overtime?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It applies the single threshold you enter. You can separately identify double-time hours, but other daily overtime rules may produce a different result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this an estimate of my net paycheck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It estimates gross pay before taxes and deductions. It also does not include bonuses or shift differentials that may affect the regular rate used by payroll."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my pay information saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This calculator runs in your browser and does not send or save the numbers you enter."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "HourSheet",
+          "item": "https://jaeyun00015-prog.github.io/hoursheet/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Overtime Pay Calculator",
+          "item": "https://jaeyun00015-prog.github.io/hoursheet/overtime-pay-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav" aria-label="Main">
+<a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f4fd1"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M16 10.5V16l4 2.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>HourSheet</span></a>
+<ul><li><a href="index.html">Time Card</a></li><li><a href="salary-to-hourly-calculator.html">Salary to Hourly</a></li><li><a href="hourly-to-salary-calculator.html">Hourly to Salary</a></li><li><a href="overtime-pay-calculator.html" aria-current="page">Overtime Pay</a></li><li><a href="pay-raise-calculator.html">Pay Raise</a></li><li><a href="about.html">About</a></li></ul>
+</nav></header>
+<main id="main">
+<section class="hero">
+<h1>Overtime Pay Calculator</h1>
+<p>Estimate your gross pay for the week, including time-and-a-half and double-time hours. Start with either your hourly wage or your annual salary.</p>
+</section>
+<section class="card" aria-label="Overtime Pay Calculator">
+<form id="calc-form" data-calculator="overtime" novalidate>
+<div class="calc-fields"><div class="calc-field"><label for="payType">How are you paid?</label><select id="payType" name="payType"><option value="hourly">Hourly wage</option><option value="salary">Annual salary</option></select></div><div class="calc-group" data-show="payType:hourly"><div class="calc-field"><label for="rate">Regular hourly rate</label><input type="number" id="rate" name="rate" value="20" min="0" max="10000000" step="any" inputmode="decimal" required></div></div><div class="calc-group" data-show="payType:salary"><div class="calc-field"><label for="annualSalary">Annual salary</label><input type="number" id="annualSalary" name="annualSalary" value="52000" min="0" max="1000000000" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="normalHours">Normal hours per week</label><input type="number" id="normalHours" name="normalHours" value="40" min="0.1" max="168" step="any" inputmode="decimal" required></div></div><div class="calc-field"><label for="worked">Total hours worked this week (including double time)</label><input type="number" id="worked" name="worked" value="45" min="0" max="744" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="threshold">Overtime after (hours)</label><input type="number" id="threshold" name="threshold" value="40" min="0" max="744" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="multiplier">Overtime multiplier</label><input type="number" id="multiplier" name="multiplier" value="1.5" min="1" max="10" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="doubleHours">Double-time hours included in the total</label><input type="number" id="doubleHours" name="doubleHours" value="0" min="0" max="744" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="currency">Display currency</label><select id="currency" name="currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="EUR">EUR (€)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option></select></div></div>
+<div class="result-actions"><button class="primary" type="submit">Calculate</button><button type="reset">Reset</button></div>
+</form>
+<div class="alert" id="calc-alert" role="alert" hidden></div>
+<noscript><p class="notice">Enable JavaScript to use this calculator.</p></noscript>
+<div id="calc-results" aria-live="polite"><div class="stat main calc-main"><div class="k">Total gross pay</div><div class="v" id="main-value">—</div></div><div class="table-wrap"><table><thead><tr><th scope="col">Type</th><th scope="col">Hours</th><th scope="col">Rate</th><th scope="col">Pay</th></tr></thead><tbody><tr><th scope="row">Regular</th><td><span id="out-regular-hours">—</span></td><td><span id="out-base">—</span></td><td><span id="out-regular">—</span></td></tr><tr><th scope="row">Overtime</th><td><span id="out-overtime-hours">—</span></td><td><span id="out-overtime-rate">—</span></td><td><span id="out-overtime">—</span></td></tr><tr><th scope="row">Double time</th><td><span id="out-double-hours">—</span></td><td><span id="out-double-rate">—</span></td><td><span id="out-double">—</span></td></tr></tbody></table></div><div class="results calc-summary"><div class="stat"><div class="k">Extra pay above straight time</div><div class="v" id="out-premium">—</div></div><div class="stat"><div class="k">Average pay per hour worked</div><div class="v" id="out-effective">—</div></div></div></div>
+<p class="calc-note">Gross pay before taxes and deductions. Currency selection changes the display only; it does not convert between currencies.</p>
+</section>
+<article class="content">
+<h2>How overtime pay is calculated</h2><p>The calculator first sets aside any double-time hours you enter. Of the remaining hours, those up to your threshold are regular hours, and the rest are overtime.</p><ul><li><strong>Regular pay</strong> = regular hours × regular hourly rate</li><li><strong>Overtime pay</strong> = overtime hours × regular hourly rate × overtime multiplier</li><li><strong>Double-time pay</strong> = double-time hours × regular hourly rate × 2</li></ul><p>For example, 45 hours at $20 per hour, with overtime after 40 hours, gives 40 × $20 = $800 in regular pay and 5 × $30 = $150 in overtime pay. The total is $950.</p><h2>If you are salaried</h2><p>When you choose annual salary, the calculator estimates your base hourly rate by dividing the salary by 52 and by your normal weekly hours. It then multiplies all hours entered by the corresponding rates. This may differ from a fixed salary paid by your employer, especially if you work fewer hours than usual.</p><h2>Overtime rules vary</h2><p>In the United States, the federal Fair Labor Standards Act generally requires covered, nonexempt employees to receive at least 1.5 times their regular rate for hours worked over 40 in a workweek. Some employees are exempt, and state laws or employment agreements may provide additional overtime, including daily overtime. See the <a href="https://www.dol.gov/agencies/whd/overtime" rel="noopener">U.S. Department of Labor overtime guidance</a> and check the rules where you work. This calculator provides an estimate only.</p><p>Need to add up your shifts first? Use the <a href="index.html">Time Card Calculator</a>.</p>
+<h2>Frequently asked questions</h2>
+<details open><summary>What does time and a half mean?</summary><p>Time and a half means each overtime hour is paid at 1.5 times the regular hourly rate. Double time means each of those hours is paid at twice the regular rate.</p></details>
+<details><summary>How do I enter double-time hours?</summary><p>Enter all hours worked in the total hours field, then enter the portion paid at double time in the double-time field. For a 48-hour week with 2 double-time hours, enter 48 and 2. Do not add the double-time hours a second time.</p></details>
+<details><summary>Does the calculator automatically apply daily overtime?</summary><p>No. It applies the single threshold you enter. You can separately identify double-time hours, but other daily overtime rules may produce a different result.</p></details>
+<details><summary>Is this an estimate of my net paycheck?</summary><p>No. It estimates gross pay before taxes and deductions. It also does not include bonuses or shift differentials that may affect the regular rate used by payroll.</p></details>
+<details><summary>Is my pay information saved?</summary><p>No. This calculator runs in your browser and does not send or save the numbers you enter.</p></details>
+</article>
+<aside class="workbook-cta" aria-labelledby="workbook-title"><div><h2 id="workbook-title">Job hunting? Get the Job Search &amp; Interview Prep Workbook ($12)</h2><p>Organize your job applications and prepare interview answers with a printable planner, application tracker and STAR story builder.</p></div><a class="cta-link" href="https://gumroad.com/l/bumul">View workbook on Gumroad →</a></aside>
+<nav class="related-tools" aria-label="More calculators"><h2>More free HourSheet calculators</h2><ul class="tool-grid"><li><a href="index.html"><strong>Time Card Calculator</strong><span>Add up daily clock-in and clock-out times, subtract breaks, and get weekly hours.</span></a></li><li><a href="salary-to-hourly-calculator.html"><strong>Salary to Hourly Calculator</strong><span>Convert an annual salary or paycheck into an hourly rate and other pay periods.</span></a></li><li><a href="hourly-to-salary-calculator.html"><strong>Hourly to Salary Calculator</strong><span>See what your hourly wage adds up to per week, month and year.</span></a></li><li><a href="pay-raise-calculator.html"><strong>Pay Raise Calculator</strong><span>Calculate a raise by percentage or compare your current pay with a new offer.</span></a></li></ul></nav>
+</main>
+<footer class="site-footer"><div class="inner"><span>© 2026 HourSheet. Free tools that run in your browser.</span>
+<ul><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="contact.html">Contact</a></li></ul></div></footer>
+<script src="assets/calculators.js?v=20270101" defer></script>
+</body>
+</html>

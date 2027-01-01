@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hourly to Salary Calculator – Weekly, Monthly &amp; Annual Pay | HourSheet</title>
+<meta name="description" content="Free hourly to salary calculator. Convert an hourly wage into daily, weekly, biweekly, monthly and annual gross pay for full-time or part-time work.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jaeyun00015-prog.github.io/hoursheet/hourly-to-salary-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HourSheet">
+<meta property="og:title" content="Hourly to Salary Calculator – Weekly, Monthly &amp; Annual Pay | HourSheet">
+<meta property="og:description" content="Free hourly to salary calculator. Convert an hourly wage into daily, weekly, biweekly, monthly and annual gross pay for full-time or part-time work.">
+<meta property="og:url" content="https://jaeyun00015-prog.github.io/hoursheet/hourly-to-salary-calculator.html">
+<meta property="og:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hourly to Salary Calculator – Weekly, Monthly &amp; Annual Pay | HourSheet">
+<meta name="twitter:description" content="Free hourly to salary calculator. Convert an hourly wage into daily, weekly, biweekly, monthly and annual gross pay for full-time or part-time work.">
+<meta name="twitter:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="theme-color" content="#1f4fd1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=20270101">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "HourSheet Hourly to Salary Calculator",
+      "url": "https://jaeyun00015-prog.github.io/hoursheet/hourly-to-salary-calculator.html",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Free hourly to salary calculator. Convert an hourly wage into daily, weekly, biweekly, monthly and annual gross pay for full-time or part-time work.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate monthly pay from an hourly wage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calculate annual pay and divide by 12. Multiplying weekly pay by four understates the average month because a year has 52 weeks, which is more than 12 × 4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this for a part-time job?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enter your actual hours per week and days per week. For example, enter 20 hours and 4 days to estimate a part-time schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the annual estimate include overtime or bonuses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It multiplies all paid hours by your regular hourly rate and does not add overtime premiums, bonuses, tips or benefits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator show take-home pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All amounts are gross pay before income tax, payroll taxes, benefits and other deductions. Check your payslip for your actual take-home pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my pay information saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This calculator runs in your browser and does not send or save the numbers you enter."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "HourSheet",
+          "item": "https://jaeyun00015-prog.github.io/hoursheet/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hourly to Salary Calculator",
+          "item": "https://jaeyun00015-prog.github.io/hoursheet/hourly-to-salary-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav" aria-label="Main">
+<a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f4fd1"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M16 10.5V16l4 2.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>HourSheet</span></a>
+<ul><li><a href="index.html">Time Card</a></li><li><a href="salary-to-hourly-calculator.html">Salary to Hourly</a></li><li><a href="hourly-to-salary-calculator.html" aria-current="page">Hourly to Salary</a></li><li><a href="overtime-pay-calculator.html">Overtime Pay</a></li><li><a href="pay-raise-calculator.html">Pay Raise</a></li><li><a href="about.html">About</a></li></ul>
+</nav></header>
+<main id="main">
+<section class="hero">
+<h1>Hourly to Salary Calculator</h1>
+<p>Turn your hourly wage into a weekly, monthly and annual salary. Adjust the hours and weeks for full-time, part-time or seasonal work.</p>
+</section>
+<section class="card" aria-label="Hourly to Salary Calculator">
+<form id="calc-form" data-calculator="hourlyToSalary" novalidate>
+<div class="calc-fields"><div class="calc-field"><label for="rate">Gross hourly rate</label><input type="number" id="rate" name="rate" value="25" min="0" max="10000000" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="hours">Hours worked per week</label><input type="number" id="hours" name="hours" value="40" min="0.1" max="168" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="days">Days worked per week</label><input type="number" id="days" name="days" value="5" min="1" max="7" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="weeks">Paid weeks per year</label><input type="number" id="weeks" name="weeks" value="52" min="0.1" max="52" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="currency">Display currency</label><select id="currency" name="currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="EUR">EUR (€)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option></select></div></div>
+<div class="result-actions"><button class="primary" type="submit">Calculate</button><button type="reset">Reset</button></div>
+</form>
+<div class="alert" id="calc-alert" role="alert" hidden></div>
+<noscript><p class="notice">Enable JavaScript to use this calculator.</p></noscript>
+<div id="calc-results" aria-live="polite"><div class="stat main calc-main"><div class="k">Annual salary</div><div class="v" id="main-value">—</div></div><div class="table-wrap"><table><thead><tr><th scope="col">Pay period</th><th scope="col">Gross pay</th></tr></thead><tbody><tr><th scope="row">Hourly</th><td><span id="out-hourly">—</span></td></tr><tr><th scope="row">Daily (typical working day)</th><td><span id="out-daily">—</span></td></tr><tr><th scope="row">Weekly (typical paid week)</th><td><span id="out-weekly">—</span></td></tr><tr><th scope="row">Biweekly (26 paychecks)</th><td><span id="out-biweekly">—</span></td></tr><tr><th scope="row">Semimonthly (24 paychecks)</th><td><span id="out-semimonthly">—</span></td></tr><tr><th scope="row">Monthly (12 payments)</th><td><span id="out-monthly">—</span></td></tr><tr><th scope="row">Annual</th><td><span id="out-annual">—</span></td></tr></tbody></table></div></div>
+<p class="calc-note">Gross pay before taxes and deductions. Currency selection changes the display only; it does not convert between currencies.</p>
+</section>
+<article class="content">
+<h2>How to convert hourly pay to an annual salary</h2><p>Multiply your hourly rate by the hours you work each week, then multiply by the number of paid weeks in the year.</p><p><strong>Annual salary = hourly rate × hours per week × paid weeks per year</strong></p><p>For example, $25 per hour × 40 hours × 52 weeks = $52,000 per year, or $4,333.33 per month on average.</p><h2>Hourly wage to annual salary examples</h2><p>These examples assume 52 paid weeks and no overtime.</p><div class="table-wrap"><table><thead><tr><th scope="col">Hourly rate</th><th scope="col">Annual at 20 hours/week</th><th scope="col">Annual at 40 hours/week</th><th scope="col">Monthly at 40 hours/week</th></tr></thead><tbody><tr><th scope="row">$15.00</th><td>$15,600.00</td><td>$31,200.00</td><td>$2,600.00</td></tr><tr><th scope="row">$20.00</th><td>$20,800.00</td><td>$41,600.00</td><td>$3,466.67</td></tr><tr><th scope="row">$25.00</th><td>$26,000.00</td><td>$52,000.00</td><td>$4,333.33</td></tr><tr><th scope="row">$30.00</th><td>$31,200.00</td><td>$62,400.00</td><td>$5,200.00</td></tr><tr><th scope="row">$40.00</th><td>$41,600.00</td><td>$83,200.00</td><td>$6,933.33</td></tr><tr><th scope="row">$50.00</th><td>$52,000.00</td><td>$104,000.00</td><td>$8,666.67</td></tr></tbody></table></div><h2>Estimating part-time and seasonal income</h2><p>If your hours change from week to week, start with a typical week. For unpaid leave, reduce the paid weeks per year. For example, 50 paid weeks represents two weeks of unpaid time off. The result assumes every paid hour is paid at the same rate.</p><p>If you regularly work extra hours, estimate a single week with the <a href="overtime-pay-calculator.html">Overtime Pay Calculator</a>. To total actual shifts, use the <a href="index.html">Time Card Calculator</a>.</p>
+<h2>Frequently asked questions</h2>
+<details open><summary>How do I calculate monthly pay from an hourly wage?</summary><p>Calculate annual pay and divide by 12. Multiplying weekly pay by four understates the average month because a year has 52 weeks, which is more than 12 × 4.</p></details>
+<details><summary>Can I use this for a part-time job?</summary><p>Yes. Enter your actual hours per week and days per week. For example, enter 20 hours and 4 days to estimate a part-time schedule.</p></details>
+<details><summary>Does the annual estimate include overtime or bonuses?</summary><p>No. It multiplies all paid hours by your regular hourly rate and does not add overtime premiums, bonuses, tips or benefits.</p></details>
+<details><summary>Does this calculator show take-home pay?</summary><p>No. All amounts are gross pay before income tax, payroll taxes, benefits and other deductions. Check your payslip for your actual take-home pay.</p></details>
+<details><summary>Is my pay information saved?</summary><p>No. This calculator runs in your browser and does not send or save the numbers you enter.</p></details>
+</article>
+<aside class="workbook-cta" aria-labelledby="workbook-title"><div><h2 id="workbook-title">Job hunting? Get the Job Search &amp; Interview Prep Workbook ($12)</h2><p>Organize your job applications and prepare interview answers with a printable planner, application tracker and STAR story builder.</p></div><a class="cta-link" href="https://gumroad.com/l/bumul">View workbook on Gumroad →</a></aside>
+<nav class="related-tools" aria-label="More calculators"><h2>More free HourSheet calculators</h2><ul class="tool-grid"><li><a href="index.html"><strong>Time Card Calculator</strong><span>Add up daily clock-in and clock-out times, subtract breaks, and get weekly hours.</span></a></li><li><a href="salary-to-hourly-calculator.html"><strong>Salary to Hourly Calculator</strong><span>Convert an annual salary or paycheck into an hourly rate and other pay periods.</span></a></li><li><a href="overtime-pay-calculator.html"><strong>Overtime Pay Calculator</strong><span>Estimate regular pay, time-and-a-half and double-time pay for a workweek.</span></a></li><li><a href="pay-raise-calculator.html"><strong>Pay Raise Calculator</strong><span>Calculate a raise by percentage or compare your current pay with a new offer.</span></a></li></ul></nav>
+</main>
+<footer class="site-footer"><div class="inner"><span>© 2026 HourSheet. Free tools that run in your browser.</span>
+<ul><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="contact.html">Contact</a></li></ul></div></footer>
+<script src="assets/calculators.js?v=20270101" defer></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay Raise Calculator – Percentage Raise &amp; New Salary | HourSheet</title>
+<meta name="description" content="Free pay raise calculator for hourly and salaried workers. Calculate a percentage raise or find the percentage difference between your current pay and a new salary.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jaeyun00015-prog.github.io/hoursheet/pay-raise-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HourSheet">
+<meta property="og:title" content="Pay Raise Calculator – Percentage Raise &amp; New Salary | HourSheet">
+<meta property="og:description" content="Free pay raise calculator for hourly and salaried workers. Calculate a percentage raise or find the percentage difference between your current pay and a new salary.">
+<meta property="og:url" content="https://jaeyun00015-prog.github.io/hoursheet/pay-raise-calculator.html">
+<meta property="og:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pay Raise Calculator – Percentage Raise &amp; New Salary | HourSheet">
+<meta name="twitter:description" content="Free pay raise calculator for hourly and salaried workers. Calculate a percentage raise or find the percentage difference between your current pay and a new salary.">
+<meta name="twitter:image" content="https://jaeyun00015-prog.github.io/hoursheet/assets/og-image.png">
+<meta name="theme-color" content="#1f4fd1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=20270101">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "HourSheet Pay Raise Calculator",
+      "url": "https://jaeyun00015-prog.github.io/hoursheet/pay-raise-calculator.html",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Free pay raise calculator for hourly and salaried workers. Calculate a percentage raise or find the percentage difference between your current pay and a new salary.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I calculate a pay cut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enter a negative percentage, such as -5, or enter a lower new pay amount. The calculator shows the difference as a negative number."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my take-home pay increase by less than the calculated raise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The calculator uses gross pay. Taxes and deductions on the additional earnings can reduce the amount that reaches your bank account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the new job has different working hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The comparison assumes the same schedule for both jobs. Convert each job separately with the salary and hourly converters if the schedules differ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator show take-home pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All amounts are gross pay before income tax, payroll taxes, benefits and other deductions. Check your payslip for your actual take-home pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my pay information saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This calculator runs in your browser and does not send or save the numbers you enter."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "HourSheet",
+          "item": "https://jaeyun00015-prog.github.io/hoursheet/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pay Raise Calculator",
+          "item": "https://jaeyun00015-prog.github.io/hoursheet/pay-raise-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav" aria-label="Main">
+<a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f4fd1"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M16 10.5V16l4 2.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>HourSheet</span></a>
+<ul><li><a href="index.html">Time Card</a></li><li><a href="salary-to-hourly-calculator.html">Salary to Hourly</a></li><li><a href="hourly-to-salary-calculator.html">Hourly to Salary</a></li><li><a href="overtime-pay-calculator.html">Overtime Pay</a></li><li><a href="pay-raise-calculator.html" aria-current="page">Pay Raise</a></li><li><a href="about.html">About</a></li></ul>
+</nav></header>
+<main id="main">
+<section class="hero">
+<h1>Pay Raise Calculator</h1>
+<p>See how much a raise changes your pay, or compare your current pay with a job offer. Work in hourly or annual amounts.</p>
+</section>
+<section class="card" aria-label="Pay Raise Calculator">
+<form id="calc-form" data-calculator="raise" novalidate>
+<div class="calc-fields"><div class="calc-field"><label for="payType">Pay type</label><select id="payType" name="payType"><option value="annual">Annual salary</option><option value="hourly">Hourly wage</option></select></div><div class="calc-field"><label for="current">Current gross pay</label><input type="number" id="current" name="current" value="50000" min="0.01" max="1000000000" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="changeType">What do you want to enter?</label><select id="changeType" name="changeType"><option value="percent">Percentage change</option><option value="new">New pay amount</option></select></div><div class="calc-field"><label for="change">Pay change (%)</label><input type="number" id="change" name="change" value="5" min="-100" max="1000000000" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="hours">Hours worked per week</label><input type="number" id="hours" name="hours" value="40" min="0.1" max="168" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="days">Days worked per week</label><input type="number" id="days" name="days" value="5" min="1" max="7" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="weeks">Paid weeks per year</label><input type="number" id="weeks" name="weeks" value="52" min="0.1" max="52" step="any" inputmode="decimal" required></div><div class="calc-field"><label for="currency">Display currency</label><select id="currency" name="currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="EUR">EUR (€)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option></select></div></div>
+<div class="result-actions"><button class="primary" type="submit">Calculate</button><button type="reset">Reset</button></div>
+</form>
+<div class="alert" id="calc-alert" role="alert" hidden></div>
+<noscript><p class="notice">Enable JavaScript to use this calculator.</p></noscript>
+<div id="calc-results" aria-live="polite"><div class="stat main calc-main"><div class="k">New pay</div><div class="v" id="main-value">—</div></div><div class="results calc-summary"><div class="stat"><div class="k">Current pay</div><div class="v" id="out-old">—</div></div><div class="stat"><div class="k">Percentage change</div><div class="v" id="out-percent">—</div></div></div><div style="margin-top:18px"><div class="table-wrap"><table><thead><tr><th scope="col">Pay period</th><th scope="col">Current</th><th scope="col">New</th><th scope="col">Difference</th></tr></thead><tbody><tr><th scope="row">Hourly</th><td><span id="old-hourly">—</span></td><td><span id="new-hourly">—</span></td><td><span id="diff-hourly">—</span></td></tr><tr><th scope="row">Weekly (typical paid week)</th><td><span id="old-weekly">—</span></td><td><span id="new-weekly">—</span></td><td><span id="diff-weekly">—</span></td></tr><tr><th scope="row">Biweekly</th><td><span id="old-biweekly">—</span></td><td><span id="new-biweekly">—</span></td><td><span id="diff-biweekly">—</span></td></tr><tr><th scope="row">Monthly</th><td><span id="old-monthly">—</span></td><td><span id="new-monthly">—</span></td><td><span id="diff-monthly">—</span></td></tr><tr><th scope="row">Annual</th><td><span id="old-annual">—</span></td><td><span id="new-annual">—</span></td><td><span id="diff-annual">—</span></td></tr></tbody></table></div></div></div>
+<p class="calc-note">Gross pay before taxes and deductions. Currency selection changes the display only; it does not convert between currencies.</p>
+</section>
+<article class="content">
+<h2>How to calculate a pay raise</h2><p>Multiply your current pay by the raise percentage to find the increase, then add that increase to your current pay.</p><ul><li><strong>New pay</strong> = current pay × (1 + raise percentage ÷ 100)</li><li><strong>Percentage change</strong> = (new pay − current pay) ÷ current pay × 100</li></ul><p>For example, a 5% raise on $50,000 adds $2,500, bringing the annual salary to $52,500. An offer of $55,000 compared with $50,000 is a 10% increase.</p><h2>Comparing two job offers</h2><p>Use the same pay period for both amounts. If one job is hourly and the other is salaried, first convert one of them with the <a href="salary-to-hourly-calculator.html">Salary to Hourly Calculator</a> or the <a href="hourly-to-salary-calculator.html">Hourly to Salary Calculator</a>. Also consider benefits, commuting costs, working hours and paid time off, which this calculator does not include.</p>
+<h2>Frequently asked questions</h2>
+<details open><summary>Can I calculate a pay cut?</summary><p>Yes. Enter a negative percentage, such as -5, or enter a lower new pay amount. The calculator shows the difference as a negative number.</p></details>
+<details><summary>Why does my take-home pay increase by less than the calculated raise?</summary><p>The calculator uses gross pay. Taxes and deductions on the additional earnings can reduce the amount that reaches your bank account.</p></details>
+<details><summary>What if the new job has different working hours?</summary><p>The comparison assumes the same schedule for both jobs. Convert each job separately with the salary and hourly converters if the schedules differ.</p></details>
+<details><summary>Does this calculator show take-home pay?</summary><p>No. All amounts are gross pay before income tax, payroll taxes, benefits and other deductions. Check your payslip for your actual take-home pay.</p></details>
+<details><summary>Is my pay information saved?</summary><p>No. This calculator runs in your browser and does not send or save the numbers you enter.</p></details>
+</article>
+<aside class="workbook-cta" aria-labelledby="workbook-title"><div><h2 id="workbook-title">Job hunting? Get the Job Search &amp; Interview Prep Workbook ($12)</h2><p>Organize your job applications and prepare interview answers with a printable planner, application tracker and STAR story builder.</p></div><a class="cta-link" href="https://gumroad.com/l/bumul">View workbook on Gumroad →</a></aside>
+<nav class="related-tools" aria-label="More calculators"><h2>More free HourSheet calculators</h2><ul class="tool-grid"><li><a href="index.html"><strong>Time Card Calculator</strong><span>Add up daily clock-in and clock-out times, subtract breaks, and get weekly hours.</span></a></li><li><a href="salary-to-hourly-calculator.html"><strong>Salary to Hourly Calculator</strong><span>Convert an annual salary or paycheck into an hourly rate and other pay periods.</span></a></li><li><a href="hourly-to-salary-calculator.html"><strong>Hourly to Salary Calculator</strong><span>See what your hourly wage adds up to per week, month and year.</span></a></li><li><a href="overtime-pay-calculator.html"><strong>Overtime Pay Calculator</strong><span>Estimate regular pay, time-and-a-half and double-time pay for a workweek.</span></a></li></ul></nav>
+</main>
+<footer class="site-footer"><div class="inner"><span>© 2026 HourSheet. Free tools that run in your browser.</span>
+<ul><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="contact.html">Contact</a></li></ul></div></footer>
+<script src="assets/calculators.js?v=20270101" defer></script>
+</body>
+</html>
